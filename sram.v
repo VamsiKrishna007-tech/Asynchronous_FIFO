@@ -1,4 +1,4 @@
-// dp_SRAM
+// SRAM
 module dp_sram 
 #( parameter AW = 32,         // Depth = 2^AW
    parameter DW = 32)         // Width = DW
