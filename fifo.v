@@ -1,6 +1,6 @@
-// dp_FIFO block
+// FIFO block
 
-module dp_fifo 
+module fifo 
 #( parameter DW = 3,
    parameter AW = 8 )
 ( input wclk, 
